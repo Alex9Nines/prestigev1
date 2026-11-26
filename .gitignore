@@ -1,0 +1,10 @@
+# Заметки по анимациям — только для локального использования
+ANIMATIONS.md
+
+# Служебные файлы
+.DS_Store
+Thumbs.db
+
+# Экспортированные иконки Instagram — только локально
+instagram.svg
+instagram.png
